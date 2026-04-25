@@ -1,0 +1,32 @@
+# Hardhat
+node_modules/
+artifacts/
+cache/
+typechain-types/
+coverage/
+coverage.json
+
+# env
+.env
+.env.local
+.env.*.local
+
+# Frontend
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+
+# misc
+*.log
+.DS_Store
+
+# OpenClaw workspace metadata
+.openclaw/
+.trash/
+AGENTS.md
+HEARTBEAT.md
+IDENTITY.md
+SOUL.md
+TOOLS.md
+USER.md
+memory/
